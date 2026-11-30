@@ -3,13 +3,11 @@
  * @author Teddy Katz
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Requirements
 //-----------------------------------------------------------------------------
 
-const moment = require("moment-timezone");
+import moment from "moment-timezone";
 
 //-----------------------------------------------------------------------------
 // Type Definitions
@@ -337,7 +335,7 @@ const tscMeetingIssueHandler = createIssueHandler({
 	},
 });
 
-module.exports = robot => {
+export default robot => {
 	robot.on("issues.closed", releaseIssueHandler);
 	robot.on("issues.closed", tscMeetingIssueHandler);
 };

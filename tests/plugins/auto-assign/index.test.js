@@ -2,15 +2,13 @@
  * @fileoverview Tests for the auto-assign plugin
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Requirements
 //-----------------------------------------------------------------------------
 
-const { Probot, ProbotOctokit } = require("probot");
-const { default: fetchMock } = require("fetch-mock");
-const autoAssign = require("../../../src/plugins/auto-assign");
+import { Probot, ProbotOctokit } from "probot";
+import fetchMock from "fetch-mock";
+import autoAssign from "../../../src/plugins/auto-assign/index.js";
 
 //-----------------------------------------------------------------------------
 // Helpers

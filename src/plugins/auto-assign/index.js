@@ -3,8 +3,6 @@
  * @author xbinaryx
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Type Definitions
 //-----------------------------------------------------------------------------
@@ -47,7 +45,7 @@ async function issueOpenedHandler(context) {
 	);
 }
 
-module.exports = robot => {
+export default robot => {
 	// We don't use the `edited` or `reopened` events and only listen for the `opened` event
 	// to avoid ambiguity when issue descriptions are edited after assignment.
 	robot.on("issues.opened", issueOpenedHandler);
