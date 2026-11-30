@@ -3,13 +3,12 @@
  * @author Gyandeep Singh
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Requirements
 //-----------------------------------------------------------------------------
 
-const plugins = require("./plugins");
+import { run } from "probot";
+import * as plugins from "./plugins/index.js";
 
 //-----------------------------------------------------------------------------
 // Type Definitions
@@ -43,4 +42,4 @@ function appFn(robot) {
 }
 
 // start the server
-import("probot").then(({ run }) => run(appFn));
+run(appFn);

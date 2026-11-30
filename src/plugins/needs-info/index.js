@@ -3,8 +3,6 @@
  * @author Gyandeep Singh
  */
 
-"use strict";
-
 const needInfoLabel = "needs info";
 
 /**
@@ -54,6 +52,6 @@ async function check(context) {
  * If the label is need info then add the comment when issue is labeled
  */
 
-module.exports = robot => {
+export default robot => {
 	robot.on("issues.closed", check);
 };

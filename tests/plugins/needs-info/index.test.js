@@ -1,8 +1,6 @@
-"use strict";
-
-const { needsInfo } = require("../../../src/plugins/index");
-const { Probot, ProbotOctokit } = require("probot");
-const { default: fetchMock } = require("fetch-mock");
+import { needsInfo } from "../../../src/plugins/index.js";
+import { Probot, ProbotOctokit } from "probot";
+import fetchMock from "fetch-mock";
 
 const API_ROOT = "https://api.github.com";
 

@@ -3,8 +3,6 @@
  * @author ESLint GitHub Bot Contributors
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Type Definitions
 //-----------------------------------------------------------------------------
@@ -170,7 +168,7 @@ async function commentOnReferencedIssues(context) {
 // Robot
 //-----------------------------------------------------------------------------
 
-module.exports = robot => {
+export default robot => {
 	robot.on(
 		["pull_request.opened", "pull_request.edited"],
 		commentOnReferencedIssues,

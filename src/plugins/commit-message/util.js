@@ -3,9 +3,7 @@
  * @author Nicholas C. Zakas
  */
 
-"use strict";
-
-exports.TAG_LABELS = new Map([
+export const TAG_LABELS = new Map([
 	["feat:", ["feature"]],
 	["feat!:", ["feature", "breaking"]],
 	["build:", ["build"]],

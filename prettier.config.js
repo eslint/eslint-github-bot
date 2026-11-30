@@ -1,6 +1,4 @@
-"use strict";
-
-module.exports = {
+export default {
 	useTabs: true,
 	tabWidth: 4,
 	arrowParens: "avoid",

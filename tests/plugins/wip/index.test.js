@@ -2,15 +2,13 @@
  * @fileoverview Tests for the WIP plugin.
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Requirements
 //-----------------------------------------------------------------------------
 
-const { wip } = require("../../../src/plugins");
-const { Probot, ProbotOctokit } = require("probot");
-const { default: fetchMock } = require("fetch-mock");
+import { wip } from "../../../src/plugins/index.js";
+import { Probot, ProbotOctokit } from "probot";
+import fetchMock from "fetch-mock";
 
 //-----------------------------------------------------------------------------
 // Helpers

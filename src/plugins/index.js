@@ -3,8 +3,6 @@
  * @author Gyandeep Singh
  */
 
-"use strict";
-
 /**
  * All the exposed plugins
  *
@@ -12,12 +10,10 @@
  * the bot. You need to also update app.js.
  */
 
-module.exports = {
-	autoAssign: require("./auto-assign"),
-	commitMessage: require("./commit-message"),
-	issuePrLink: require("./issue-pr-link"),
-	needsInfo: require("./needs-info"),
-	recurringIssues: require("./recurring-issues"),
-	releaseMonitor: require("./release-monitor"),
-	wip: require("./wip"),
-};
+export { default as autoAssign } from "./auto-assign/index.js";
+export { default as commitMessage } from "./commit-message/index.js";
+export { default as issuePrLink } from "./issue-pr-link/index.js";
+export { default as needsInfo } from "./needs-info/index.js";
+export { default as recurringIssues } from "./recurring-issues/index.js";
+export { default as releaseMonitor } from "./release-monitor/index.js";
+export { default as wip } from "./wip/index.js";

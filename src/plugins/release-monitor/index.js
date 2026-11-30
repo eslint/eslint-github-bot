@@ -3,8 +3,6 @@
  * @author Gyandeep Singh
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Type Definitions
 //-----------------------------------------------------------------------------
@@ -247,7 +245,7 @@ async function prOpenHandler(context) {
 	});
 }
 
-module.exports = robot => {
+export default robot => {
 	robot.on("issues.labeled", issueLabeledHandler);
 	robot.on("issues.closed", issueCloseHandler);
 	robot.on(

@@ -4,14 +4,12 @@
  * @author Gyandeep Singh
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Requirements
 //-----------------------------------------------------------------------------
 
-const commentMessage = require("./createMessage");
-const { TAG_LABELS } = require("./util");
+import commentMessage from "./createMessage.js";
+import { TAG_LABELS } from "./util.js";
 
 //-----------------------------------------------------------------------------
 // Type Definitions
@@ -175,7 +173,7 @@ async function processCommitMessage(context) {
  * check commit message
  */
 
-module.exports = robot => {
+export default robot => {
 	robot.on(
 		[
 			"pull_request.opened",

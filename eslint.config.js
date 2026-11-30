@@ -1,10 +1,8 @@
-"use strict";
+import { defineConfig, globalIgnores } from "eslint/config";
+import eslintConfigESLint from "eslint-config-eslint";
+import globals from "globals";
 
-const { defineConfig, globalIgnores } = require("eslint/config");
-const eslintConfigESLint = require("eslint-config-eslint/cjs");
-const globals = require("globals");
-
-module.exports = defineConfig([
+export default defineConfig([
 	globalIgnores(["coverage/"]),
 	eslintConfigESLint,
 	{
@@ -15,7 +13,7 @@ module.exports = defineConfig([
 	{
 		files: ["eslint.config.js"],
 		rules: {
-			"n/no-unpublished-require": "off",
+			"n/no-unpublished-import": "off",
 		},
 	},
 	{
@@ -26,7 +24,7 @@ module.exports = defineConfig([
 			},
 		},
 		rules: {
-			"n/no-unpublished-require": "off",
+			"n/no-unpublished-import": "off",
 		},
 	},
 ]);

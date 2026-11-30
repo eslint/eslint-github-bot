@@ -3,8 +3,6 @@
  * @author Aniketh Saha
  */
 
-"use strict";
-
 const MESSAGE_LENGTH_LIMIT = 72;
 
 const ERROR_MESSAGES = {
@@ -24,7 +22,7 @@ const ERROR_MESSAGES = {
  * @returns {string} the message to comment
  * @private
  */
-module.exports = function commentMessage(errors, username) {
+export default function commentMessage(errors, username) {
 	const errorMessages = [];
 
 	errors.forEach(err => {
@@ -43,4 +41,4 @@ ${errorMessages.join("\n")}
 
 Read more about contributing to ESLint [here](https://eslint.org/docs/latest/contribute/)
 `;
-};
+}

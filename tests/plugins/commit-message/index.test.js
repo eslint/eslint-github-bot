@@ -1,9 +1,7 @@
-"use strict";
-
-const { commitMessage } = require("../../../src/plugins/index");
-const { TAG_LABELS } = require("../../../src/plugins/commit-message/util");
-const { Probot, ProbotOctokit } = require("probot");
-const { default: fetchMock } = require("fetch-mock");
+import { commitMessage } from "../../../src/plugins/index.js";
+import { TAG_LABELS } from "../../../src/plugins/commit-message/util.js";
+import { Probot, ProbotOctokit } from "probot";
+import fetchMock from "fetch-mock";
 
 const API_ROOT = "https://api.github.com";
 

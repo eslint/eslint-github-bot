@@ -3,8 +3,6 @@
  * @author Kevin Partington
  */
 
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Type Definitions
 //-----------------------------------------------------------------------------
@@ -175,7 +173,7 @@ async function prChangedHandler(context) {
 // Robot
 //-----------------------------------------------------------------------------
 
-module.exports = robot => {
+export default robot => {
 	robot.on(
 		[
 			"pull_request.opened",

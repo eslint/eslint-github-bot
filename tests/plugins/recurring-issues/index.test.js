@@ -2,15 +2,13 @@
  * @fileoverview Tests for recurring-issues plugin.
  * @author Nicholas C. Zakas
  */
-"use strict";
-
 //-----------------------------------------------------------------------------
 // Requirements
 //-----------------------------------------------------------------------------
 
-const { recurringIssues } = require("../../../src/plugins/index");
-const { Probot, ProbotOctokit } = require("probot");
-const { default: fetchMock } = require("fetch-mock");
+import { recurringIssues } from "../../../src/plugins/index.js";
+import { Probot, ProbotOctokit } from "probot";
+import fetchMock from "fetch-mock";
 
 //-----------------------------------------------------------------------------
 // Helpers
