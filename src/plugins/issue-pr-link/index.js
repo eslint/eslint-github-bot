@@ -78,7 +78,7 @@ async function getOpenIssue(context, issueNumber) {
 		const { data: issue } = await context.octokit.issues.get(
 			context.repo({ issue_number: issueNumber }),
 		);
-		return issue.state === "open" ? issue : null;
+		return issue.state === "open" && !issue.pull_request ? issue : null;
 	} catch {
 		// Issue doesn't exist or we don't have access
 		return null;
