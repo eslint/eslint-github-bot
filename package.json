@@ -40,7 +40,7 @@
     "globals": "^17.15.0",
     "jest": "^30.5.2",
     "lint-staged": "^16.4.0",
-    "prettier": "3.10.1",
+    "prettier": "3.10.2",
     "yorkie": "^2.0.0"
   },
   "keywords": [
